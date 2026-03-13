@@ -16,7 +16,7 @@
         <nav class="top-nav">
             <div class="nav-container">
                 <div class="nav-left">
-                    <a href="admin.html" class="logo">
+                    <a href="admin.php" class="logo">
                         <div class="logo-icon">
                             <svg viewBox="0 0 24 24" fill="currentColor">
                                 <path d="M19 3H5c-1.1 0-2 .9-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 14H7v-2h10v2zm0-4H7v-2h10v2zm0-4H7V7h10v2z"/>
@@ -53,7 +53,7 @@
                         <span class="user-name">Alex Matt</span>
                     </button>
 
-                    <a href="admin.html" class="btn btn-ghost">← Dashboard</a>
+                    <a href="admin.php" class="btn btn-ghost">← Dashboard</a>
                 </div>
             </div>
         </nav>
@@ -107,7 +107,7 @@
 
                             <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
                                 <a href="#" class="btn">Save Profile</a>
-                                <a href="admin.html" class="btn btn-ghost">Cancel</a>
+                                <a href="admin.php" class="btn btn-ghost">Cancel</a>
                             </div>
                         </div>
                     </div>

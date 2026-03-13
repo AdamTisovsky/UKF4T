@@ -31,8 +31,8 @@
                     </p>
 
                     <div style="display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap;">
-                        <a href="login.html" class="btn">Prejsť na Login</a>
-                        <a href="index.html" class="btn btn-ghost">Späť na Web</a>
+                        <a href="login.php" class="btn">Prejsť na Login</a>
+                        <a href="index.php" class="btn btn-ghost">Späť na Web</a>
                     </div>
                 </div>
             </div>

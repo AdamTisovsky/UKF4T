@@ -63,7 +63,7 @@
 
 		<div class="container align-items-center">
 
-			<a class="navbar-brand" href="index.html">
+			<a class="navbar-brand" href="index.php">
 				<img src="images/logo.png" class="logo">
 			</a>
 			<button class="navbar-toggler d-flex d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight">
@@ -79,24 +79,24 @@
 				<div class="offcanvas-body justify-content-end">
 					<ul id="navbar" class="navbar-nav d-flex justify-content-end flex-wrap list-unstyled m-0">
 						<li class="nav-item">
-							<a class="nav-link" href="index.html">Home</a>
+							<a class="nav-link" href="index.php">Home</a>
 						</li>
 						<li class="nav-item">
-							<a class="nav-link" href="blog.html">Blog</a>
+							<a class="nav-link" href="blog.php">Blog</a>
 						</li>
 						<li class="nav-item">
-							<a class="nav-link" href="about.html">About</a>
+							<a class="nav-link" href="about.php">About</a>
 						</li>
 
 						<li class="nav-item">
-							<a class="nav-link" href="contact.html">Contact</a>
+							<a class="nav-link" href="contact.php">Contact</a>
 						</li>
 
 						<li class="nav-item">
 		                  <div class="user-items">
 		                    <ul class="d-flex justify-content-end list-unstyled m-0">
 		                      <li>
-		                        <a href="login.html">
+		                        <a href="login.php">
 		                          <svg class="bi" width="20" height="20"><use xlink:href="#person"></use></svg>
 		                        </a>
 		                      </li>
@@ -112,128 +112,12 @@
 	</nav>	
 </header>
 
-<section id="slider" class="position-relative padding-xlarge no-padding-top">
-
-	<div class="container">
-
-		<div class="swiper main-slider overflow-hidden">
-		    <div class="swiper-wrapper">
-
-		        <div class="swiper-slide">
-					<img src="images/slider-img1.jpg" class="slider-img img-fluid">
-				  	<div class="carousel-text text-start">
-				        <div class="story-title-wrap mt-3">
-							<div class="post-meta"><a href="blog.html">Fashion</a></div>
-							<h2 class="story-title"><a href="single-post.html">The most powerful small sized robots in the world</a></h2>				
-							<p>How did the hand pies look? Did you love the brownies? How many choux did you eat in one sitting? After  a gorgeous selection of our favorites for a client to send as a new year’s gift.</p>
-							<div class="entry-meta">
-								<span class="author"><span class="sp">by</span><span class="author-name">Jenny Matt</span></span>
-								<span class="meta-date"><span class="sp">-</span><time class="published" datetime="">Feb 12, 2022</time></span>
-							</div>
-						</div>
-				    </div>
-				</div>
-
-				<div class="swiper-slide">
-					<img src="images/slider-img2.jpg" class="slider-img img-fluid">
-				  	<div class="carousel-text text-start">
-				        <div class="story-title-wrap mt-3">
-							<div class="post-meta"><a href="blog.html">Fashion</a></div>
-							<h2 class="story-title"><a href="single-post.html">The most powerful small sized robots in the world</a></h2>				
-							<p>How did the hand pies look? Did you love the brownies? How many choux did you eat in one sitting? After  a gorgeous selection of our favorites for a client to send as a new year’s gift.</p>
-							<div class="entry-meta">
-								<span class="author"><span class="sp">by</span><span class="author-name">Jenny Matt</span></span>
-								<span class="meta-date"><span class="sp">-</span><time class="published" datetime="">Feb 12, 2022</time></span>
-							</div>
-						</div>
-				    </div>
-				</div>
-
-				<div class="swiper-slide">
-					<img src="images/slider-img3.jpg" class="slider-img img-fluid">
-				  	<div class="carousel-text text-start">
-				        <div class="story-title-wrap mt-3">
-							<div class="post-meta"><a href="blog.html">Fashion</a></div>
-							<h2 class="story-title"><a href="single-post.html">The most powerful small sized robots in the world</a></h2>				
-							<p>How did the hand pies look? Did you love the brownies? How many choux did you eat in one sitting? After  a gorgeous selection of our favorites for a client to send as a new year’s gift.</p>
-							<div class="entry-meta">
-								<span class="author"><span class="sp">by</span><span class="author-name">Jenny Matt</span></span>
-								<span class="meta-date"><span class="sp">-</span><time class="published" datetime="">Feb 12, 2022</time></span>
-							</div>
-						</div>
-				    </div>
-				</div>
-		    </div>
-		</div>
-	    <div class="swiper-icon swiper-arrow slider-arrow-next position-absolute top-0 bottom-0 end-0 d-flex align-items-center">
-          <a href="#"><svg class="bi" width="60" height="60"><use xlink:href="#long-arrow-alt-right"></use></svg></a>
-        </div>
-	    <div class="swiper-icon swiper-arrow slider-arrow-prev position-absolute top-0 bottom-0 start-0 d-flex align-items-center">
-          <a href="#"><svg class="bi" width="60" height="60"><use xlink:href="#long-arrow-alt-left"></use></svg></a>
-        </div>
-        <div class="swiper-pagination main-slider-pagination"></div>
-
-	</div>
-</section>
-
-<section id="latest-posts" class="latest-posts margin-large">
-	<div class="container">
-		<div class="title-wrap d-flex justify-content-between">			
-			<div class="section-header">
-				<h4 class="elementary-title">Latest Posts</h4>
-			</div><!--section-header-->
-			<a href="blog.html" class="button">All news<svg class="bi" width="18" height="18"><use xlink:href="#chevron-forward"></use></svg></a>
-		</div>
-		<div class="row">
-			<div class="post-item col-md-4">
-				<figure class="zoom-effect">
-					<a href="single-post.html" class="zoom-in"><img src="images/item1.jpg" alt="stories" class="blogImg img-fluid"></a>
-				</figure>
-				<div class="story-title-wrap mt-3">
-					<div class="post-meta"><a href="blog.html">Fashion</a></div>
-					<h3 class="story-title"><a href="single-post.html">10 Distinctive Features of the iPhone and iPod Touch</a></h3>				
-					<div class="entry-meta">
-						<span class="author"><span class="sp">by</span><span class="author-name">Jenny Matt</span></span>
-						<span class="meta-date"><span class="sp">-</span><time class="published" datetime="">Feb 12, 2022</time></span>
-					</div>
-				</div>
-			</div>
-			<div class="post-item col-md-4">
-				<figure class="zoom-effect">
-					<a href="single-post.html" class="zoom-in"><img src="images/item2.jpg" alt="stories" class="blogImg img-fluid"></a>
-				</figure>
-				<div class="story-title-wrap mt-3">
-					<div class="post-meta"><a href="blog.html">Fashion</a></div>
-					<h3 class="story-title"><a href="single-post.html">10 Things That Make the iPhone and iPod touch different</a></h3>				
-					<div class="entry-meta">
-						<span class="author"><span class="sp">by</span><span class="author-name">Jenny Matt</span></span>
-						<span class="meta-date"><span class="sp">-</span><time class="published" datetime="">Feb 12, 2022</time></span>
-					</div>
-				</div>
-			</div>
-			<div class="post-item col-md-4">
-				<figure class="zoom-effect">
-					<a href="single-post.html" class="zoom-in"><img src="images/item3.jpg" alt="stories" class="blogImg img-fluid"></a>
-				</figure>
-				<div class="story-title-wrap mt-3">
-					<div class="post-meta"><a href="blog.html">Fashion</a></div>
-					<h3 class="story-title"><a href="single-post.html">10 Things That Make the iPhone and iPod touch different</a></h3>				
-					<div class="entry-meta">
-						<span class="author"><span class="sp">by</span><span class="author-name">Jenny Matt</span></span>
-						<span class="meta-date"><span class="sp">-</span><time class="published" datetime="">Feb 12, 2022</time></span>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-</section>
-
 <footer id="footer" class="padding-large">
 	<div class="container">
 	    <div class="row">
 
 	      <div class="col-md-3 mb-5">
-			<a href="index.html"><img src="images/logo-light.png" class="logo"></a>
+			<a href="index.php"><img src="images/logo-light.png" class="logo"></a>
 			<p>Vel non nibh vestibulum massa ullamcorper. Bibendum ultrices venenatis, id id sed mass commodo eros duis ut cras neque.</p>
 		    <p>©2023 TechLight / HTML template by <a href="https://templatesjungle.com/" class="link-primary fw-bold text-decoration-underline" target="_blank">TemplatesJungle</a></p>
 	      </div>

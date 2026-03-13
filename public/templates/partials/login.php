@@ -69,7 +69,7 @@ https://templatemo.com/tm-608-daynight-admin
                         </div>
                         <input type="password" class="form-input" placeholder="Enter your password">
                     </div>
-                    <button type="submit" class="btn btn-primary" onclick="event.preventDefault(); window.location.href='index.html';">
+                    <button type="submit" class="btn btn-primary" onclick="event.preventDefault(); window.location.href='index.php';">
                         Sign In
                     </button>
                 </form>

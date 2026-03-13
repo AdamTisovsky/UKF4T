@@ -64,7 +64,7 @@
 
 		<div class="container align-items-center">
 
-			<a class="navbar-brand" href="index.html">
+			<a class="navbar-brand" href="index.php">
 				<img src="images/logo.png" class="logo">
 			</a>
 			<button class="navbar-toggler d-flex d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight">
@@ -80,24 +80,24 @@
 				<div class="offcanvas-body justify-content-end">
 					<ul id="navbar" class="navbar-nav d-flex justify-content-end flex-wrap list-unstyled m-0">
 						<li class="nav-item">
-							<a class="nav-link" href="index.html">Home</a>
+							<a class="nav-link" href="index.php">Home</a>
 						</li>
 						<li class="nav-item">
-							<a class="nav-link" href="blog.html">Blog</a>
+							<a class="nav-link" href="blog.php">Blog</a>
 						</li>
 						<li class="nav-item">
-							<a class="nav-link" href="about.html">About</a>
+							<a class="nav-link" href="about.php">About</a>
 						</li>
 
 						<li class="nav-item">
-							<a class="nav-link" href="contact.html">Contact</a>
+							<a class="nav-link" href="contact.php">Contact</a>
 						</li>
 
 						<li class="nav-item">
 		                  <div class="user-items">
 		                    <ul class="d-flex justify-content-end list-unstyled m-0">
 		                      <li>
-		                        <a href="login.html">
+		                        <a href="login.php">
 		                          <svg class="bi" width="20" height="20"><use xlink:href="#person"></use></svg>
 		                        </a>
 		                      </li>
@@ -122,7 +122,7 @@
         <div class="page-title text-center">
           <h2>Contact Us</h2>
           <div class="breadcum-items">
-            <span class="item"><a href="index.html">Home /</a></span>
+            <span class="item"><a href="index.php">Home /</a></span>
             <span class="item colored">Contact Us</span>
           </div>
         </div>
@@ -263,7 +263,7 @@
 	    <div class="row">
 
 	      <div class="col-md-3 mb-5">
-			<a href="index.html"><img src="images/logo-light.png" class="logo"></a>
+			<a href="index.php"><img src="images/logo-light.png" class="logo"></a>
 			<p>Vel non nibh vestibulum massa ullamcorper. Bibendum ultrices venenatis, id id sed mass commodo eros duis ut cras neque.</p>
 		    <p>©2023 TechLight / HTML template by <a href="https://templatesjungle.com/" class="link-primary fw-bold text-decoration-underline" target="_blank">TemplatesJungle</a></p>
 	      </div>

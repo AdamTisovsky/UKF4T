@@ -16,7 +16,7 @@
 
     <div class="mobile-menu">
         <div class="mobile-menu-header">
-            <a href="admin.html" class="logo">
+            <a href="admin.php" class="logo">
                 <div class="logo-icon">
                     <svg viewBox="0 0 24 24" fill="currentColor">
                         <path d="M19 3H5c-1.1 0-2 .9-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 14H7v-2h10v2zm0-4H7v-2h10v2zm0-4H7V7h10v2z"/>
@@ -33,7 +33,7 @@
         </div>
 
         <nav class="mobile-menu-nav">
-            <a href="admin.html" class="active">
+            <a href="admin.php" class="active">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <rect x="3" y="3" width="7" height="7" rx="1"/>
                     <rect x="14" y="3" width="7" height="7" rx="1"/>
@@ -64,7 +64,7 @@
                 </svg>
                 Users
             </a>
-            <a href="settings.html">
+            <a href="settings.php">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <circle cx="12" cy="12" r="3"/>
                     <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
@@ -74,7 +74,7 @@
         </nav>
 
         <div class="mobile-menu-footer">
-            <a href="login.html" class="mobile-logout-btn">
+            <a href="login.php" class="mobile-logout-btn">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
                     <polyline points="16 17 21 12 16 7"/>
@@ -109,7 +109,7 @@
         <nav class="top-nav">
             <div class="nav-container">
                 <div class="nav-left">
-                    <a href="admin.html" class="logo">
+                    <a href="admin.php" class="logo">
                         <div class="logo-icon">
                             <svg viewBox="0 0 24 24" fill="currentColor">
                                 <path d="M19 3H5c-1.1 0-2 .9-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 14H7v-2h10v2zm0-4H7v-2h10v2zm0-4H7V7h10v2z"/>
@@ -120,7 +120,7 @@
 
                     <div class="nav-menu">
                         <div class="nav-item">
-                            <a href="admin.html" class="nav-link active">
+                            <a href="admin.php" class="nav-link active">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <rect x="3" y="3" width="7" height="7" rx="1"/>
                                     <rect x="14" y="3" width="7" height="7" rx="1"/>
@@ -159,7 +159,7 @@
                             </a>
                         </div>
                         <div class="nav-item">
-                            <a href="settings.html" class="nav-link">
+                            <a href="settings.php" class="nav-link">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <circle cx="12" cy="12" r="3"/>
                                     <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
@@ -197,7 +197,7 @@
                         <span class="user-name">Admin</span>
                     </button>
 
-                    <a href="login.html" class="btn-logout" title="Logout">
+                    <a href="login.php" class="btn-logout" title="Logout">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
                             <polyline points="16 17 21 12 16 7"/>
@@ -249,9 +249,9 @@
                     </div>
                 </div>
                 <div style="display:flex; flex-wrap:wrap; gap:0.75rem; padding:0 1.5rem 1.5rem;">
-                    <a href="blog-post-create.html" class="btn">+ Create Blog Post</a>
-                    <a href="category-create.html" class="btn btn-ghost">+ Create Category</a>
-                    <a href="user-create.html" class="btn btn-ghost">+ Create User</a>
+                    <a href="blog-post-create.php" class="btn">+ Create Blog Post</a>
+                    <a href="category-create.php" class="btn btn-ghost">+ Create Category</a>
+                    <a href="user-create.php" class="btn btn-ghost">+ Create User</a>
                 </div>
             </div>
 
@@ -261,7 +261,7 @@
                         <h3 class="card-title">Blog Posts</h3>
                         <p class="card-subtitle">CRUD pre blog posty: názov, obsah, kategória, vytvoril, čas vytvorenia</p>
                     </div>
-                    <a href="blog-post-create.html" class="btn btn-ghost">+ New Post</a>
+                    <a href="blog-post-create.php" class="btn btn-ghost">+ New Post</a>
                 </div>
                 <div class="table-container">
                     <table>
@@ -291,7 +291,7 @@
                                 <td><span class="badge badge-green">Published</span></td>
                                 <td>
                                     <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-                                        <a href="blog-post-edit.html" class="btn btn-ghost">Edit</a>
+                                        <a href="blog-post-edit.php" class="btn btn-ghost">Edit</a>
                                         <a href="#" class="btn btn-ghost">Delete</a>
                                     </div>
                                 </td>
@@ -310,7 +310,7 @@
                                 <td><span class="badge badge-green">Published</span></td>
                                 <td>
                                     <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-                                        <a href="blog-post-edit.html" class="btn btn-ghost">Edit</a>
+                                        <a href="blog-post-edit.php" class="btn btn-ghost">Edit</a>
                                         <a href="#" class="btn btn-ghost">Delete</a>
                                     </div>
                                 </td>
@@ -329,7 +329,7 @@
                                 <td><span class="badge badge-green">Published</span></td>
                                 <td>
                                     <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-                                        <a href="blog-post-edit.html" class="btn btn-ghost">Edit</a>
+                                        <a href="blog-post-edit.php" class="btn btn-ghost">Edit</a>
                                         <a href="#" class="btn btn-ghost">Delete</a>
                                     </div>
                                 </td>
@@ -348,7 +348,7 @@
                                 <td><span class="badge badge-red">Draft</span></td>
                                 <td>
                                     <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-                                        <a href="blog-post-edit.html" class="btn btn-ghost">Edit</a>
+                                        <a href="blog-post-edit.php" class="btn btn-ghost">Edit</a>
                                         <a href="#" class="btn btn-ghost">Delete</a>
                                     </div>
                                 </td>
@@ -364,7 +364,7 @@
                         <h3 class="card-title">Categories</h3>
                         <p class="card-subtitle">CRUD pre kategórie blogu</p>
                     </div>
-                    <a href="category-create.html" class="btn btn-ghost">+ New Category</a>
+                    <a href="category-create.php" class="btn btn-ghost">+ New Category</a>
                 </div>
                 <div class="table-container">
                     <table>
@@ -385,7 +385,7 @@
                                 <td>4</td>
                                 <td>
                                     <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-                                        <a href="category-edit.html" class="btn btn-ghost">Edit</a>
+                                        <a href="category-edit.php" class="btn btn-ghost">Edit</a>
                                         <a href="#" class="btn btn-ghost">Delete</a>
                                     </div>
                                 </td>
@@ -401,7 +401,7 @@
                         <h3 class="card-title">Users</h3>
                         <p class="card-subtitle">CRUD pre používateľov, ktorí vytvárajú blog posty</p>
                     </div>
-                    <a href="user-create.html" class="btn btn-ghost">+ New User</a>
+                    <a href="user-create.php" class="btn btn-ghost">+ New User</a>
                 </div>
                 <div class="table-container">
                     <table>
@@ -424,7 +424,7 @@
                                 <td>4</td>
                                 <td>
                                     <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-                                        <a href="user-edit.html" class="btn btn-ghost">Edit</a>
+                                        <a href="user-edit.php" class="btn btn-ghost">Edit</a>
                                         <a href="#" class="btn btn-ghost">Delete</a>
                                     </div>
                                 </td>

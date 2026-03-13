@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Create User - Blog CMS</title>
+    <title>Edit User - Blog CMS</title>
     <script>
         if (localStorage.getItem('daynight-theme') === 'carbon') {
             document.documentElement.classList.add('carbon');
@@ -16,7 +16,7 @@
         <nav class="top-nav">
             <div class="nav-container">
                 <div class="nav-left">
-                    <a href="admin.html" class="logo">
+                    <a href="admin.php" class="logo">
                         <div class="logo-icon">
                             <svg viewBox="0 0 24 24" fill="currentColor">
                                 <path d="M19 3H5c-1.1 0-2 .9-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 14H7v-2h10v2zm0-4H7v-2h10v2zm0-4H7V7h10v2z"/>
@@ -26,35 +26,35 @@
                     </a>
                 </div>
                 <div class="nav-right">
-                    <a href="admin.html" class="btn btn-ghost">← Back to Dashboard</a>
+                    <a href="admin.php" class="btn btn-ghost">← Back to Dashboard</a>
                 </div>
             </div>
         </nav>
 
         <main class="main-content">
             <div class="page-header">
-                <h1 class="greeting">Create User</h1>
-                <p class="greeting-sub">Samostatná stránka pre vytvorenie nového používateľa.</p>
+                <h1 class="greeting">Edit User</h1>
+                <p class="greeting-sub">Samostatná stránka pre úpravu existujúceho používateľa.</p>
             </div>
 
             <div class="card">
                 <div class="card-header">
                     <div>
-                        <h3 class="card-title">New User Form</h3>
-                        <p class="card-subtitle">Frontend only ukážka formulára</p>
+                        <h3 class="card-title">Edit User Form</h3>
+                        <p class="card-subtitle">Predvyplnená ukážka edit formulára</p>
                     </div>
-                    <span class="badge badge-green">Create</span>
+                    <span class="badge badge-red">Edit</span>
                 </div>
 
                 <div style="padding:0 1.5rem 1.5rem;">
                     <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap:1rem; margin-bottom:1rem;">
                         <div>
                             <label style="display:block; margin-bottom:0.5rem; font-weight:500;">Meno</label>
-                            <input type="text" placeholder="Napr. Jenny Matt" style="width:100%; padding:0.85rem 1rem; border:1px solid var(--border-color); border-radius:12px; background:var(--surface-color); color:var(--text-primary);">
+                            <input type="text" value="Jenny Matt" style="width:100%; padding:0.85rem 1rem; border:1px solid var(--border-color); border-radius:12px; background:var(--surface-color); color:var(--text-primary);">
                         </div>
                         <div>
                             <label style="display:block; margin-bottom:0.5rem; font-weight:500;">Email</label>
-                            <input type="email" placeholder="napr. jenny.matt@example.com" style="width:100%; padding:0.85rem 1rem; border:1px solid var(--border-color); border-radius:12px; background:var(--surface-color); color:var(--text-primary);">
+                            <input type="email" value="jenny.matt@example.com" style="width:100%; padding:0.85rem 1rem; border:1px solid var(--border-color); border-radius:12px; background:var(--surface-color); color:var(--text-primary);">
                         </div>
                     </div>
 
@@ -62,25 +62,25 @@
                         <div>
                             <label style="display:block; margin-bottom:0.5rem; font-weight:500;">Rola</label>
                             <select style="width:100%; padding:0.85rem 1rem; border:1px solid var(--border-color); border-radius:12px; background:var(--surface-color); color:var(--text-primary);">
-                                <option>Author</option>
+                                <option selected>Author</option>
                                 <option>Editor</option>
                                 <option>Admin</option>
                             </select>
                         </div>
                         <div>
-                            <label style="display:block; margin-bottom:0.5rem; font-weight:500;">Heslo</label>
-                            <input type="password" placeholder="********" style="width:100%; padding:0.85rem 1rem; border:1px solid var(--border-color); border-radius:12px; background:var(--surface-color); color:var(--text-primary);">
+                            <label style="display:block; margin-bottom:0.5rem; font-weight:500;">Nové heslo</label>
+                            <input type="password" placeholder="Nechať prázdne, ak sa nemení" style="width:100%; padding:0.85rem 1rem; border:1px solid var(--border-color); border-radius:12px; background:var(--surface-color); color:var(--text-primary);">
                         </div>
                     </div>
 
                     <div style="margin-bottom:1rem;">
                         <label style="display:block; margin-bottom:0.5rem; font-weight:500;">Bio / Poznámka</label>
-                        <textarea rows="6" placeholder="Krátky popis používateľa..." style="width:100%; padding:0.85rem 1rem; border:1px solid var(--border-color); border-radius:12px; background:var(--surface-color); color:var(--text-primary); resize:vertical;"></textarea>
+                        <textarea rows="6" style="width:100%; padding:0.85rem 1rem; border:1px solid var(--border-color); border-radius:12px; background:var(--surface-color); color:var(--text-primary); resize:vertical;">Author of the TechLight demo posts used in the admin panel.</textarea>
                     </div>
 
                     <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
-                        <a href="admin.html" class="btn">Save User</a>
-                        <a href="admin.html" class="btn btn-ghost">Cancel</a>
+                        <a href="admin.php" class="btn">Update User</a>
+                        <a href="admin.php" class="btn btn-ghost">Cancel</a>
                     </div>
                 </div>
             </div>

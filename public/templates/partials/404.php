@@ -64,7 +64,7 @@
 
 		<div class="container align-items-center">
 
-			<a class="navbar-brand" href="index.html">
+			<a class="navbar-brand" href="index">
 				<img src="images/logo.png" class="logo">
 			</a>
 			<button class="navbar-toggler d-flex d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight">
@@ -80,24 +80,24 @@
 				<div class="offcanvas-body justify-content-end">
 					<ul id="navbar" class="navbar-nav d-flex justify-content-end flex-wrap list-unstyled m-0">
 						<li class="nav-item">
-							<a class="nav-link" href="index.html">Home</a>
+							<a class="nav-link" href="index">Home</a>
 						</li>
 						<li class="nav-item">
-							<a class="nav-link" href="blog.html">Blog</a>
+							<a class="nav-link" href="blog">Blog</a>
 						</li>
 						<li class="nav-item">
-							<a class="nav-link" href="about.html">About</a>
+							<a class="nav-link" href="about">About</a>
 						</li>
 
 						<li class="nav-item">
-							<a class="nav-link" href="contact.html">Contact</a>
+							<a class="nav-link" href="contact">Contact</a>
 						</li>
 
 						<li class="nav-item">
 		                  <div class="user-items">
 		                    <ul class="d-flex justify-content-end list-unstyled m-0">
 		                      <li>
-		                        <a href="login.html">
+		                        <a href="login">
 		                          <svg class="bi" width="20" height="20"><use xlink:href="#person"></use></svg>
 		                        </a>
 		                      </li>
@@ -119,88 +119,14 @@
 			<div class="col-xl-8 offset-xl-2 col-lg-10 offset-lg-1">
 				
 				<div class="page-title text-center">
-					<h2>About us</h2>
+					<h2>404</h2>
 					<div class="breadcum-items">
-						<span class="item"><a href="index.html">Home /</a></span>
-						<span class="item colored">About Us</span>
+						<span class="item"><a href="index">Home /</a></span>
+						<span class="item colored">404</span>
 					</div>
 				</div>
 
 			</div>
-		</div>
-	</div>
-</section>
-
-<section id="company-services" class="padding-large">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-3 col-md-6 pb-3">
-        <div class="icon-box d-flex">
-          <div class="icon-box-icon pe-3 pb-3">
-            <svg class="cart-outline">
-              <use xlink:href="#cart-outline" />
-            </svg>
-          </div>
-          <div class="icon-box-content">
-            <h3 class="card-title text-dark">Free delivery</h3>
-            <p>Consectetur adipi elit lorem ipsum dolor sit amet.</p>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-3 col-md-6 pb-3">
-        <div class="icon-box d-flex">
-          <div class="icon-box-icon pe-3 pb-3">
-            <svg class="quality">
-              <use xlink:href="#quality" />
-            </svg>
-          </div>
-          <div class="icon-box-content">
-            <h3 class="card-title text-dark">Quality guarantee</h3>
-            <p>Dolor sit amet orem ipsu mcons ectetur adipi elit.</p>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-3 col-md-6 pb-3">
-        <div class="icon-box d-flex">
-          <div class="icon-box-icon pe-3 pb-3">
-            <svg class="price-tag">
-              <use xlink:href="#price-tag" />
-            </svg>
-          </div>
-          <div class="icon-box-content">
-            <h3 class="card-title text-dark">Daily offers</h3>
-            <p>Amet consectetur adipi elit loreme ipsum dolor sit.</p>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-3 col-md-6 pb-3">
-        <div class="icon-box d-flex">
-          <div class="icon-box-icon pe-3 pb-3">
-            <svg class="shield-plus">
-              <use xlink:href="#shield-plus" />
-            </svg>
-          </div>
-          <div class="icon-box-content">
-            <h3 class="card-title text-dark">Secure payment</h3>
-            <p>Rem Lopsum dolor sit amet, consectetur adipi elit.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="padding-large no-padding-top">
-	<div class="container">
-		<div class="row">
-			<div class="single-image col-md-12">
-				<h2>What's our motto?</h2>
-				<p>
-					Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste.
-				</p>
-			</div>
-			<img src="images/about.jpg" title="about" />			
-			<p class="mt-3">Incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste.</p>
 		</div>
 	</div>
 </section>
@@ -210,7 +136,7 @@
 	    <div class="row">
 
 	      <div class="col-md-3 mb-5">
-			<a href="index.html"><img src="images/logo-light.png" class="logo"></a>
+			<a href="index"><img src="images/logo-light.png" class="logo"></a>
 			<p>Vel non nibh vestibulum massa ullamcorper. Bibendum ultrices venenatis, id id sed mass commodo eros duis ut cras neque.</p>
 		    <p>©2023 TechLight / HTML template by <a href="https://templatesjungle.com/" class="link-primary fw-bold text-decoration-underline" target="_blank">TemplatesJungle</a></p>
 	      </div>
